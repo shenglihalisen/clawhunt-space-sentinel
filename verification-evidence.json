@@ -1,0 +1,22 @@
+{
+  "seed": 20261227,
+  "frames_simulated": 2963,
+  "wave_count": 5,
+  "waves_cleared": 5,
+  "boss_spawned": true,
+  "boss_hp": 0,
+  "boss_defeated": true,
+  "victory": true,
+  "game_over": false,
+  "player_deaths": 0,
+  "player_hp": 91,
+  "score": 7650,
+  "kills": 35,
+  "powerups_collected": 0,
+  "external_requests": 0,
+  "console_errors": 0,
+  "error_sample": [],
+  "deterministic_across_runs": true,
+  "runner": "Node.js v24.22.3 executing engine.js + game.js verify() (headless, fixed seed 20261227, fixed 1/60s steps)",
+  "method": "cd solution && python -m http.server 8080; open /?verify=1; or node _verify_shooter.js"
+}
