@@ -1,0 +1,21 @@
+{
+  "canvas": {"width": 640, "height": 800},
+  "seed": 20261227,
+  "player": {"speed": 5.2, "hp": 100, "fire_interval": 9, "bullet_speed": 11, "bullet_damage": 10, "rapid_frames": 600},
+  "enemy_types": {
+    "scout": {"hp": 10, "speed": 2.2, "score": 100, "pattern": "sine_weave"},
+    "diver": {"hp": 15, "speed": 3.0, "score": 150, "pattern": "home_dive"},
+    "gunner": {"hp": 20, "speed": 1.6, "score": 200, "pattern": "hover_shoot"},
+    "orbiter": {"hp": 25, "speed": 1.4, "score": 250, "pattern": "circle_orbit"}
+  },
+  "waves": [
+    {"wave": 1, "groups": [{"type": "scout", "count": 5, "interval": 40}]},
+    {"wave": 2, "groups": [{"type": "scout", "count": 4, "interval": 36}, {"type": "diver", "count": 2, "interval": 60}]},
+    {"wave": 3, "groups": [{"type": "gunner", "count": 4, "interval": 50}, {"type": "scout", "count": 4, "interval": 30}]},
+    {"wave": 4, "groups": [{"type": "orbiter", "count": 4, "interval": 55}, {"type": "diver", "count": 3, "interval": 50}]},
+    {"wave": 5, "groups": [{"type": "gunner", "count": 3, "interval": 45}, {"type": "orbiter", "count": 3, "interval": 50}, {"type": "diver", "count": 3, "interval": 40}]}
+  ],
+  "boss": {"hp": 300, "speed": 1.2, "fire_interval": 50, "bullet_speed": 3.4, "bullet_damage": 4, "score": 2000},
+  "powerups": [{"id": "rapid", "weight": 0.4}, {"id": "shield", "weight": 0.3}, {"id": "heal", "weight": 0.3}],
+  "drop_chance": 0.18
+}

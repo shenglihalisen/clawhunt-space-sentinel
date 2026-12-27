@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>深空哨兵 · 纵向卷轴太空射击</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>深空哨兵 <small>Deep Space Sentinel · 5 波 + 首领</small></h1>
+    <div class="hud">
+      <span>得分 <b id="hud-score">0</b></span>
+      <span>最高分 <b id="hud-best">0</b></span>
+      <span>生命 <b id="hud-hp">100</b></span>
+      <span>进度 <b id="hud-wave">第 1 / 5 波</b></span>
+    </div>
+  </header>
+  <main>
+    <section class="stage-wrap">
+      <canvas id="stage" width="640" height="800" aria-label="太空射击游戏画布"></canvas>
+    </section>
+    <aside>
+      <h2>操作</h2>
+      <p><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 或方向键移动；<kbd>Space</kbd> 射击；鼠标移动跟随、按住左键射击。</p>
+      <p><kbd>P</kbd> 暂停/继续；<kbd>R</kbd> 重开。最高分保存在本机 localStorage。</p>
+      <div class="row">
+        <button id="btn-pause">暂停</button>
+        <button id="btn-restart">重开</button>
+      </div>
+      <h2>敌人与道具</h2>
+      <ul>
+        <li>侦察机：正弦蛇形下降</li>
+        <li>俯冲机：追踪玩家俯冲</li>
+        <li>炮艇：悬停后发射瞄准弹</li>
+        <li>环绕机：绕中心圆周运动</li>
+        <li>道具：R 三连发 / S 护盾 / H 治疗</li>
+      </ul>
+      <pre id="verify-result" hidden></pre>
+    </aside>
+  </main>
+  <footer>原创 MIT 代码 / CC0-1.0 参数与图形 · <a href="../README.md">题包说明</a></footer>
+  <script src="engine.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
