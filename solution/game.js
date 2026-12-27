@@ -226,6 +226,10 @@
     if (boss && boss.hp > 0 && boss.entered) {
       var bx = boss.x - p.x;
       move = Math.abs(bx) > 24 ? (bx > 0 ? 1 : -1) : Math.sin(st.frame / 26);
+    } else if (st.powerups.length) {
+      // collect falling powerups first (covers rapid / shield / heal paths in automated verification)
+      var pu = st.powerups[0];
+      move = Math.abs(pu.x - p.x) > 8 ? (pu.x > p.x ? 1 : -1) : 0;
     } else if (st.enemies.length) {
       var best = null, bd = 1e9;
       st.enemies.forEach(function (e) { if (e.y > -10) { var d = Math.abs(e.x - p.x) + e.y * 0.05; if (d < bd) { bd = d; best = e; } } });

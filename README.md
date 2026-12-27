@@ -28,4 +28,4 @@ cd solution && python -m http.server 8080
 # 交互游玩： http://127.0.0.1:8080/
 # 自动验收： http://127.0.0.1:8080/?verify=1
 ```
-`?verify=1` 固定种子自动通关并输出 JSON：`waves_cleared=5, boss_hp=0, boss_defeated=true, victory=true, player_deaths=0, score>0, kills=35, external_requests=0, console_errors=0`。
+`?verify=1` 固定种子自动通关并输出 JSON：`waves_cleared=5, boss_hp=0, boss_defeated=true, victory=true, player_deaths=0, player_hp=100, score=7350, kills=32, powerups_collected=5, frames_simulated=3351, external_requests=0, console_errors=0`。

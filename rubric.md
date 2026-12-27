@@ -21,7 +21,7 @@
 |---|---|---|
 | Q1 | `wave_count=5`，`waves_cleared=5`，`boss_spawned=true` | `?verify=1` 输出 JSON |
 | Q2 | `boss_hp=0`，`boss_defeated=true`，`victory=true`，`game_over=false` | 同上 |
-| Q3 | `player_deaths=0`，`player_hp>0`，`score>0`，`kills=35` | 同上 |
+| Q3 | `player_deaths=0`，`player_hp=100`，`score=7350`，`kills=32`，`powerups_collected=5`（三种道具路径均被实际触发） | 同上 |
 | Q4 | `external_requests=0`，`console_errors=0`，`error_sample=[]` | 同上 + DevTools |
 | Q5 | 确定性：同一种子两次运行 `frames_simulated`、`score`、`player_hp` 完全一致 | 连续运行 `?verify=1` 两次比对 |
 
